@@ -1,11 +1,10 @@
-from django.http import HttpResponse
 from django.shortcuts import render
 
 def home(requests):
-    return render(requests, "index.html")
+    return render(requests, "website/index.html")
 
 def about(requests):
-    return render(requests, "about.html")
+    return render(requests, "website/about.html")
 
 def contact(requests):
-    return render(requests, "contact.html")
+    return render(requests, "website/contact.html")
