@@ -1,4 +1,4 @@
-#!/home/ashkan/Desktop/mysite/myenv/bin/python3
+#!/home/ashkan/Desktop/blog-site/myenv/bin/python
 # When the django-admin.py deprecation ends, remove this script.
 import warnings
 
