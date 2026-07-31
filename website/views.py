@@ -1,10 +1,13 @@
 from django.shortcuts import render
+from django.http import HttpResponse,JsonResponse
 
-def home(requests):
-    return render(requests, "website/index.html")
+def index_view(request):
+    return render(request,'website/index.html')
 
-def about(requests):
-    return render(requests, "website/about.html")
 
-def contact(requests):
-    return render(requests, "website/contact.html")
+def about_view(request):
+    return render(request,'website/about.html')
+
+
+def contact_view(request):
+    return render(request,'website/contact.html')
