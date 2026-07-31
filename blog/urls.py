@@ -7,5 +7,5 @@ app_name = 'blog'
 urlpatterns = [
     path('' ,blog_view,name='index'),
     path('single' ,blog_single,name='single'),
-    path('test/', test_page, name='test'),
+    path('post-<int:pid>' , test_page, name='test'),
 ]
