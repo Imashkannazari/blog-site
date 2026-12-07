@@ -6,6 +6,9 @@ app_name = 'blog'
 
 urlpatterns = [
     path('' ,blog_view,name='index'),
-    path('single' ,blog_single,name='single'),
-    path('post-<int:pid>' , test_page, name='test'),
+    path('<int:pid>' ,blog_single,name='single'),
+    path('category/<str:cat_name>' ,blog_view,name='category'),
+    path('author/<str:author_username>',blog_view,name='author'),
+    path('search/',blog_search,name='search'),
+    #path('test',test,name='test'),
 ]
