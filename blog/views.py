@@ -1,6 +1,9 @@
 from django.shortcuts import render,get_object_or_404
 from blog.models import Post
 from django.core.paginator import Paginator,EmptyPage,PageNotAnInteger
+
+
+
 # Create your views here.
 def blog_view(request,**kwargs):
     posts = Post.objects.filter(status=1)
